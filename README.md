@@ -3,7 +3,7 @@
 [jam]: https://itch.io/jam/tweettweetjam-4
 [tic80]: https://tic.computer
 
-![banner](banner.jpg)
+![banner](media/banner.png)
 
 Align all planets! Or don't. Just enjoy a nice pixelated simulation of a star
 system. More likely than not, the planets will align on their own sooner or
