@@ -2,6 +2,8 @@
 
 [jam]: https://itch.io/jam/tweettweetjam-4
 [tic80]: https://tic.computer
+[palette]: https://lospec.com/palette-list/sweetie-16
+[grafxkid]: https://grafxkid.tumblr.com/palettes
 
 ![banner](media/banner.png)
 
@@ -20,3 +22,5 @@ later!
 Created by Theogen Ratkin for the [TweetTweetJam 4][jam].
 
 Made with [TIC-80][tic80].
+
+Palette used: [Sweetie 16][palette] by [GrafxKid][grafxkid].
