@@ -19,8 +19,6 @@ function TIC()
 	circ(x,y,15,3)
 	line(170,y,174,y,1)
 	for i,o in pairs(a)do
-		k=m.cos(o.t)*o.r
-		j=m.sin(o.t)*o.r
 		s=i==2
 		if w then
 			o.t=a[3].t
@@ -30,6 +28,8 @@ function TIC()
 			o.t=o.t%p
 		end
 		circb(x,y,o.r,s and 1 or 15)
+		k=m.cos(o.t)*o.r
+		j=m.sin(o.t)*o.r
 		circ(x+k,y+j,i+1,o.c)
 	end
 	if b(a[1].t-a[2].t)<e and b(a[1].t-a[3].t)<e then
