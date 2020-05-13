@@ -21,14 +21,15 @@ function TIC()
 	for i,o in pairs(a)do
 		k=m.cos(o.t)*o.r
 		j=m.sin(o.t)*o.r
+		s=i==2
 		if w then
 			o.t=a[3].t
 		else
-			o.t=o.t+(y-o.r)/1000/(i==2 and btn(4)and 2 or 1)
-			if i==2 and o.t>=p then t=t+1 end
+			o.t=o.t+(y-o.r)/1000/(s and btn(4)and 2 or 1)
+			if s and o.t>=p then t=t+1 end
 			o.t=o.t%p
 		end
-		circb(x,y,o.r,i==2 and 1 or 15)
+		circb(x,y,o.r,s and 1 or 15)
 		circ(x+k,y+j,i+1,o.c)
 	end
 	if b(a[1].t-a[2].t)<e and b(a[1].t-a[3].t)<e then
