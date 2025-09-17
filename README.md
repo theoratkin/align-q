@@ -19,7 +19,7 @@ later!
 
 ## Credits
 
-Created by Theogen Ratkin for the [TweetTweetJam 4][jam].
+Created by Theo Ratkin for the [TweetTweetJam 4][jam].
 
 Made with [TIC-80][tic80].
 

@@ -1,5 +1,5 @@
 -- title:  Align Q
--- author: Theogen Ratkin
+-- author: Theo Ratkin
 -- desc:   Align all planets. Or don't!
 -- script: lua
 
