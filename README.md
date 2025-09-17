@@ -1,7 +1,7 @@
 # Align Q
 
 [jam]: https://itch.io/jam/tweettweetjam-4
-[tic80]: https://tic.computer
+[tic80]: https://tic80.com/
 [palette]: https://lospec.com/palette-list/sweetie-16
 [grafxkid]: https://grafxkid.tumblr.com/palettes
 
